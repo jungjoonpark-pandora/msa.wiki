@@ -1,0 +1,1 @@
+refer: https://www.nginx.com/blog/service-discovery-in-a-microservices-architecture/
