@@ -1,4 +1,4 @@
-### Service Discovery 
+# Service Discovery 
 
 
 ## What is Service Discovery
@@ -11,7 +11,7 @@ REST - 각 서비스는 다른 서비스의 ip/port정보를 기반으로 통신
 
 
 ## Client-side Discovery vs Server-side Discovery
-# Client-side Discovery
+###  Client-side Discovery
 
 
 
