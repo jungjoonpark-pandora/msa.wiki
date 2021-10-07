@@ -12,8 +12,15 @@ REST - 각 서비스는 다른 서비스의 ip/port정보를 기반으로 통신
 
 ## Client-side Discovery vs Server-side Discovery
 ###  Client-side Discovery
+Service Client가 직접 target 서비스를 찾고 로드벨런싱 해야함.
+1. 각 서비스들은 시작시 자신의 네트워크 정보를 Service Registry에 등록
+2. 각 서비스들은 종료 시점에 Service Registry에서 삭제됨
+3. Service Registry는 등록된 서비스의 상태를 지속적으로 모니터링함.
+
+ex> Netflix Eureka, Netflix Ribbon
 
 
 
 
-# Server-side Discovery
+
+###  Server-side Discovery
