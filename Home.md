@@ -21,6 +21,13 @@ ex> Netflix Eureka, Netflix Ribbon
 
 
 
-
-
 ###  Server-side Discovery
+Service Client 앞에 Proxy서버(로드벨런서)를 두고 서버가 서비스를 관리함.
+ex> AWS ELB
+
+
+
+## Service Registry
+각 서비스의 네트워크 위치 정보를 저장하는 데이터베이스
+ex> zookeeper, consul, etcd, eureka
+
